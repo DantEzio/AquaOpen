@@ -1,0 +1,15 @@
+# Python 3.12.13. Direct dependencies shared across S1–S6.
+# Scientific stack from the local environment.
+numpy==2.4.4
+pandas==3.0.2
+matplotlib==3.10.8
+scipy==1.17.1
+scikit-learn==1.8.0
+networkx==3.6.1
+PyYAML==6.0.3
+pyswmm==2.1.0
+swmm-toolkit==0.16.0
+julian==0.14
+# Reference SDK and training versions, not historical run metadata.
+openai==2.26.0
+torch==2.10.0
