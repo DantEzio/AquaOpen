@@ -374,7 +374,7 @@ class DataProcessor:
         self.scaling_params = None
         
         # Set up directories
-        self.processed_data_dir = Path("S5/results_P2C/processed_data")
+        self.processed_data_dir = Path("S4/results_P2C/processed_data")
         self.processed_data_dir.mkdir(parents=True, exist_ok=True)
         
         print(f"Initialized DataProcessor for network: {self.n_nodes} nodes, {self.n_links} links")

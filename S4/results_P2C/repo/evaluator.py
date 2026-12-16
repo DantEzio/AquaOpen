@@ -874,7 +874,7 @@ class Evaluator:
         self._extract_network_info()
         
         # Create output directories
-        self.results_dir = Path("S5/results_P2C") / self.eval_config.results_dir
+        self.results_dir = Path("S4/results_P2C") / self.eval_config.results_dir
         self.plots_dir = self.results_dir / self.eval_config.plots_dir
         self.results_dir.mkdir(parents=True, exist_ok=True)
         self.plots_dir.mkdir(parents=True, exist_ok=True)

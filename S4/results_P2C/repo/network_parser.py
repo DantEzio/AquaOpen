@@ -896,7 +896,7 @@ class NetworkParser:
             result: Parsed network data dictionary
         """
         # Create output directory
-        output_dir = Path("S5/results_P2C/parsed_network")
+        output_dir = Path("S4/results_P2C/parsed_network")
         output_dir.mkdir(parents=True, exist_ok=True)
         
         # Save with timestamp in filename

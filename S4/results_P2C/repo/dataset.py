@@ -729,7 +729,7 @@ class SWMMDataset(Dataset):
             filename = f"swmm_dataset_{dataset_type}_{timestamp}.pkl"
             
             # Create directory if it doesn't exist
-            save_dir = Path("S5/results_P2C/datasets")
+            save_dir = Path("S4/results_P2C/datasets")
             save_dir.mkdir(parents=True, exist_ok=True)
             filepath = str(save_dir / filename)
         else:

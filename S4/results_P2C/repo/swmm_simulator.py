@@ -278,8 +278,8 @@ class SWMMSimulator:
         )
         
         # Set up directories
-        self.results_dir = Path("S5/results_P2C/simulation_results")
-        self.temp_dir = Path("S5/results_P2C/temp")
+        self.results_dir = Path("S4/results_P2C/simulation_results")
+        self.temp_dir = Path("S4/results_P2C/temp")
         self.results_dir.mkdir(parents=True, exist_ok=True)
         self.temp_dir.mkdir(parents=True, exist_ok=True)
         

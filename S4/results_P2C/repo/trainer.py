@@ -563,7 +563,7 @@ class SurrogateTrainer:
         self.criterion = nn.MSELoss(reduction='mean')
         
         # Initialize checkpoint manager
-        checkpoint_dir = os.path.join("S5/results_P2C", self.system_config.checkpoint_dir)
+        checkpoint_dir = os.path.join("S4/results_P2C", self.system_config.checkpoint_dir)
         self.checkpoint_manager = CheckpointManager(
             checkpoint_dir=checkpoint_dir,
             keep_checkpoints=self.training_config.keep_checkpoints
@@ -577,7 +577,7 @@ class SurrogateTrainer:
         self.best_model_state = None
         
         # Create results directory
-        self.results_dir = Path("S5/results_P2C") / self.system_config.results_dir
+        self.results_dir = Path("S4/results_P2C") / self.system_config.results_dir
         self.results_dir.mkdir(parents=True, exist_ok=True)
         
         print(f"Initialized SurrogateTrainer:")

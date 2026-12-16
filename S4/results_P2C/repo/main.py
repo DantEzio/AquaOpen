@@ -23,7 +23,7 @@ The pipeline consists of:
 9. Results saving and reporting
 
 All hyperparameters are loaded from config.yaml, and all outputs are saved
-to S5/results_P2C/ for reproducibility and analysis.
+to S4/results_P2C/ for reproducibility and analysis.
 
 Classes:
     MainPipeline: Main orchestration class implementing the complete workflow
@@ -75,7 +75,7 @@ class MainPipeline:
     Attributes:
         config: Complete configuration dictionary loaded from config.yaml
         config_path: Path to configuration file
-        results_dir: Base directory for all outputs (S5/results_P2C/)
+        results_dir: Base directory for all outputs (S4/results_P2C/)
         checkpoint_dir: Directory for model checkpoints
         plots_dir: Directory for visualization plots
         device: PyTorch device (CPU/GPU) for computation
@@ -101,7 +101,7 @@ class MainPipeline:
         
     Note:
         Follows paper methodology exactly. All hyperparameters from config.yaml.
-        Creates reproducible outputs in S5/results_P2C/ directory structure.
+        Creates reproducible outputs in S4/results_P2C/ directory structure.
     """
     
     def __init__(self, config_path: str = "config.yaml"):
@@ -188,7 +188,7 @@ class MainPipeline:
         self.device = self.config.system.torch_device
         
         # Set up directory structure
-        self.results_dir = Path("S5/results_P2C")
+        self.results_dir = Path("S4/results_P2C")
         self.checkpoint_dir = self.results_dir / self.config.system.checkpoint_dir
         self.plots_dir = self.results_dir / self.config.system.results_dir / "plots"
         

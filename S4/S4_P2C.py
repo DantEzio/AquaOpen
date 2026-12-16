@@ -1,5 +1,5 @@
 """
-S5_P2C.py — Paper-to-Code Pipeline (4-stage, deepseek-reasoner)
+S4_P2C.py — Paper-to-Code Pipeline (4-stage, deepseek-reasoner)
 
 Adapted from S5_Paper2Code, consolidated into a single script.
 
@@ -21,10 +21,10 @@ import copy
 from openai import OpenAI
 
 # ── Configuration ──────────────────────────────────────────────────────────────
-PAPER_MD   = "S5/data/Paper.md"
-NET_FILE   = "S5/data/Ji.inp"
-OUTPUT_DIR = "S5/results_P2C"
-REPO_DIR   = "S5/results_P2C/repo"
+PAPER_MD   = "S4/data/Paper.md"
+NET_FILE   = "S4/data/Ji.inp"
+OUTPUT_DIR = "S4/results_P2C"
+REPO_DIR   = "S4/results_P2C/repo"
 MODEL      = "deepseek-v4-pro"
 
 client = OpenAI(
@@ -669,7 +669,7 @@ Based on everything above, write ONLY the file "{todo_file_name}".
    and interfaces". Do not add or rename public methods.
 4. Reference config.yaml for all hyperparameters.
 5. Import every external symbol you use before using it.
-6. Output paths must point to S5/results_P2C/ and be created with os.makedirs if absent.
+6. Output paths must point to S4/results_P2C/ and be created with os.makedirs if absent.
 7. Use CUDA if available.
 
 ## Logic Analysis for {todo_file_name}:
@@ -738,7 +738,7 @@ Review focus:
 - Gradient flow: loss.backward() must propagate through the full computation graph.
 - optimizer.zero_grad() placement; scheduler.step() timing.
 - model.eval() + torch.no_grad() during validation and test inference.
-- Output paths pointing to S5/results/; created with os.makedirs if absent.
+- Output paths pointing to S4/results_P2C/; created with os.makedirs if absent.
 - Logical inconsistencies between the paper method and the implementation.
 
 Guidelines:
