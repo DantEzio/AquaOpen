@@ -1,0 +1,674 @@
+[
+  {
+    "station_id": "Station_A",
+    "region": "North Zone",
+    "time": "2026-03-24 00:00",
+    "hourly_rainfall_mm": 2.0,
+    "rainfall_level": "Light Rain"
+  },
+  {
+    "station_id": "Station_A",
+    "region": "North Zone",
+    "time": "2026-03-24 01:00",
+    "hourly_rainfall_mm": 15.9,
+    "rainfall_level": "Moderate Rain"
+  },
+  {
+    "station_id": "Station_A",
+    "region": "North Zone",
+    "time": "2026-03-24 02:00",
+    "hourly_rainfall_mm": 47.6,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_A",
+    "region": "North Zone",
+    "time": "2026-03-24 03:00",
+    "hourly_rainfall_mm": 20.5,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_A",
+    "region": "North Zone",
+    "time": "2026-03-24 04:00",
+    "hourly_rainfall_mm": 59.3,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_A",
+    "region": "North Zone",
+    "time": "2026-03-24 05:00",
+    "hourly_rainfall_mm": 50.6,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_A",
+    "region": "North Zone",
+    "time": "2026-03-24 06:00",
+    "hourly_rainfall_mm": 30.9,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_A",
+    "region": "North Zone",
+    "time": "2026-03-24 07:00",
+    "hourly_rainfall_mm": 14.1,
+    "rainfall_level": "Moderate Rain"
+  },
+  {
+    "station_id": "Station_B",
+    "region": "Central Zone",
+    "time": "2026-03-24 00:00",
+    "hourly_rainfall_mm": 3.1,
+    "rainfall_level": "Light Rain"
+  },
+  {
+    "station_id": "Station_B",
+    "region": "Central Zone",
+    "time": "2026-03-24 01:00",
+    "hourly_rainfall_mm": 17.4,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_B",
+    "region": "Central Zone",
+    "time": "2026-03-24 02:00",
+    "hourly_rainfall_mm": 52.7,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_B",
+    "region": "Central Zone",
+    "time": "2026-03-24 03:00",
+    "hourly_rainfall_mm": 23.1,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_B",
+    "region": "Central Zone",
+    "time": "2026-03-24 04:00",
+    "hourly_rainfall_mm": 63.8,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_B",
+    "region": "Central Zone",
+    "time": "2026-03-24 05:00",
+    "hourly_rainfall_mm": 56.7,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_B",
+    "region": "Central Zone",
+    "time": "2026-03-24 06:00",
+    "hourly_rainfall_mm": 35.3,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_B",
+    "region": "Central Zone",
+    "time": "2026-03-24 07:00",
+    "hourly_rainfall_mm": 15.5,
+    "rainfall_level": "Moderate Rain"
+  },
+  {
+    "station_id": "Station_C",
+    "region": "East Zone",
+    "time": "2026-03-24 00:00",
+    "hourly_rainfall_mm": 4.1,
+    "rainfall_level": "Light Rain"
+  },
+  {
+    "station_id": "Station_C",
+    "region": "East Zone",
+    "time": "2026-03-24 01:00",
+    "hourly_rainfall_mm": 16.2,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_C",
+    "region": "East Zone",
+    "time": "2026-03-24 02:00",
+    "hourly_rainfall_mm": 56.0,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_C",
+    "region": "East Zone",
+    "time": "2026-03-24 03:00",
+    "hourly_rainfall_mm": 24.8,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_C",
+    "region": "East Zone",
+    "time": "2026-03-24 04:00",
+    "hourly_rainfall_mm": 69.0,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_C",
+    "region": "East Zone",
+    "time": "2026-03-24 05:00",
+    "hourly_rainfall_mm": 61.2,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_C",
+    "region": "East Zone",
+    "time": "2026-03-24 06:00",
+    "hourly_rainfall_mm": 39.2,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_C",
+    "region": "East Zone",
+    "time": "2026-03-24 07:00",
+    "hourly_rainfall_mm": 18.1,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_D",
+    "region": "South Zone",
+    "time": "2026-03-24 00:00",
+    "hourly_rainfall_mm": 2.8,
+    "rainfall_level": "Light Rain"
+  },
+  {
+    "station_id": "Station_D",
+    "region": "South Zone",
+    "time": "2026-03-24 01:00",
+    "hourly_rainfall_mm": 18.6,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_D",
+    "region": "South Zone",
+    "time": "2026-03-24 02:00",
+    "hourly_rainfall_mm": 58.3,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_D",
+    "region": "South Zone",
+    "time": "2026-03-24 03:00",
+    "hourly_rainfall_mm": 24.5,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_D",
+    "region": "South Zone",
+    "time": "2026-03-24 04:00",
+    "hourly_rainfall_mm": 73.3,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_D",
+    "region": "South Zone",
+    "time": "2026-03-24 05:00",
+    "hourly_rainfall_mm": 63.1,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_D",
+    "region": "South Zone",
+    "time": "2026-03-24 06:00",
+    "hourly_rainfall_mm": 39.0,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_D",
+    "region": "South Zone",
+    "time": "2026-03-24 07:00",
+    "hourly_rainfall_mm": 18.5,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_E",
+    "region": "West Zone",
+    "time": "2026-03-24 00:00",
+    "hourly_rainfall_mm": 2.9,
+    "rainfall_level": "Light Rain"
+  },
+  {
+    "station_id": "Station_E",
+    "region": "West Zone",
+    "time": "2026-03-24 01:00",
+    "hourly_rainfall_mm": 19.0,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_E",
+    "region": "West Zone",
+    "time": "2026-03-24 02:00",
+    "hourly_rainfall_mm": 59.9,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_E",
+    "region": "West Zone",
+    "time": "2026-03-24 03:00",
+    "hourly_rainfall_mm": 26.0,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_E",
+    "region": "West Zone",
+    "time": "2026-03-24 04:00",
+    "hourly_rainfall_mm": 72.7,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_E",
+    "region": "West Zone",
+    "time": "2026-03-24 05:00",
+    "hourly_rainfall_mm": 63.3,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_E",
+    "region": "West Zone",
+    "time": "2026-03-24 06:00",
+    "hourly_rainfall_mm": 40.1,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_E",
+    "region": "West Zone",
+    "time": "2026-03-24 07:00",
+    "hourly_rainfall_mm": 18.6,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_F",
+    "region": "North Zone",
+    "time": "2026-03-24 00:00",
+    "hourly_rainfall_mm": 4.4,
+    "rainfall_level": "Light Rain"
+  },
+  {
+    "station_id": "Station_F",
+    "region": "North Zone",
+    "time": "2026-03-24 01:00",
+    "hourly_rainfall_mm": 19.6,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_F",
+    "region": "North Zone",
+    "time": "2026-03-24 02:00",
+    "hourly_rainfall_mm": 57.6,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_F",
+    "region": "North Zone",
+    "time": "2026-03-24 03:00",
+    "hourly_rainfall_mm": 24.8,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_F",
+    "region": "North Zone",
+    "time": "2026-03-24 04:00",
+    "hourly_rainfall_mm": 70.9,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_F",
+    "region": "North Zone",
+    "time": "2026-03-24 05:00",
+    "hourly_rainfall_mm": 60.7,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_F",
+    "region": "North Zone",
+    "time": "2026-03-24 06:00",
+    "hourly_rainfall_mm": 37.8,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_F",
+    "region": "North Zone",
+    "time": "2026-03-24 07:00",
+    "hourly_rainfall_mm": 19.9,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_G",
+    "region": "North Zone",
+    "time": "2026-03-24 00:00",
+    "hourly_rainfall_mm": 3.5,
+    "rainfall_level": "Light Rain"
+  },
+  {
+    "station_id": "Station_G",
+    "region": "North Zone",
+    "time": "2026-03-24 01:00",
+    "hourly_rainfall_mm": 16.8,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_G",
+    "region": "North Zone",
+    "time": "2026-03-24 02:00",
+    "hourly_rainfall_mm": 54.5,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_G",
+    "region": "North Zone",
+    "time": "2026-03-24 03:00",
+    "hourly_rainfall_mm": 23.8,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_G",
+    "region": "North Zone",
+    "time": "2026-03-24 04:00",
+    "hourly_rainfall_mm": 66.7,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_G",
+    "region": "North Zone",
+    "time": "2026-03-24 05:00",
+    "hourly_rainfall_mm": 57.9,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_G",
+    "region": "North Zone",
+    "time": "2026-03-24 06:00",
+    "hourly_rainfall_mm": 36.6,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_G",
+    "region": "North Zone",
+    "time": "2026-03-24 07:00",
+    "hourly_rainfall_mm": 16.7,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_H",
+    "region": "East Zone",
+    "time": "2026-03-24 00:00",
+    "hourly_rainfall_mm": 3.2,
+    "rainfall_level": "Light Rain"
+  },
+  {
+    "station_id": "Station_H",
+    "region": "East Zone",
+    "time": "2026-03-24 01:00",
+    "hourly_rainfall_mm": 15.3,
+    "rainfall_level": "Moderate Rain"
+  },
+  {
+    "station_id": "Station_H",
+    "region": "East Zone",
+    "time": "2026-03-24 02:00",
+    "hourly_rainfall_mm": 50.4,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_H",
+    "region": "East Zone",
+    "time": "2026-03-24 03:00",
+    "hourly_rainfall_mm": 23.0,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_H",
+    "region": "East Zone",
+    "time": "2026-03-24 04:00",
+    "hourly_rainfall_mm": 60.8,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_H",
+    "region": "East Zone",
+    "time": "2026-03-24 05:00",
+    "hourly_rainfall_mm": 51.3,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_H",
+    "region": "East Zone",
+    "time": "2026-03-24 06:00",
+    "hourly_rainfall_mm": 34.2,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_H",
+    "region": "East Zone",
+    "time": "2026-03-24 07:00",
+    "hourly_rainfall_mm": 18.2,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_I",
+    "region": "West Zone",
+    "time": "2026-03-24 00:00",
+    "hourly_rainfall_mm": 2.2,
+    "rainfall_level": "Light Rain"
+  },
+  {
+    "station_id": "Station_I",
+    "region": "West Zone",
+    "time": "2026-03-24 01:00",
+    "hourly_rainfall_mm": 13.7,
+    "rainfall_level": "Moderate Rain"
+  },
+  {
+    "station_id": "Station_I",
+    "region": "West Zone",
+    "time": "2026-03-24 02:00",
+    "hourly_rainfall_mm": 46.0,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_I",
+    "region": "West Zone",
+    "time": "2026-03-24 03:00",
+    "hourly_rainfall_mm": 19.5,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_I",
+    "region": "West Zone",
+    "time": "2026-03-24 04:00",
+    "hourly_rainfall_mm": 56.1,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_I",
+    "region": "West Zone",
+    "time": "2026-03-24 05:00",
+    "hourly_rainfall_mm": 46.2,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_I",
+    "region": "West Zone",
+    "time": "2026-03-24 06:00",
+    "hourly_rainfall_mm": 29.0,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_I",
+    "region": "West Zone",
+    "time": "2026-03-24 07:00",
+    "hourly_rainfall_mm": 14.6,
+    "rainfall_level": "Moderate Rain"
+  },
+  {
+    "station_id": "Station_J",
+    "region": "North Zone",
+    "time": "2026-03-24 00:00",
+    "hourly_rainfall_mm": 1.2,
+    "rainfall_level": "Trace"
+  },
+  {
+    "station_id": "Station_J",
+    "region": "North Zone",
+    "time": "2026-03-24 01:00",
+    "hourly_rainfall_mm": 12.8,
+    "rainfall_level": "Moderate Rain"
+  },
+  {
+    "station_id": "Station_J",
+    "region": "North Zone",
+    "time": "2026-03-24 02:00",
+    "hourly_rainfall_mm": 38.0,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_J",
+    "region": "North Zone",
+    "time": "2026-03-24 03:00",
+    "hourly_rainfall_mm": 18.4,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_J",
+    "region": "North Zone",
+    "time": "2026-03-24 04:00",
+    "hourly_rainfall_mm": 47.3,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_J",
+    "region": "North Zone",
+    "time": "2026-03-24 05:00",
+    "hourly_rainfall_mm": 39.8,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_J",
+    "region": "North Zone",
+    "time": "2026-03-24 06:00",
+    "hourly_rainfall_mm": 26.0,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_J",
+    "region": "North Zone",
+    "time": "2026-03-24 07:00",
+    "hourly_rainfall_mm": 13.2,
+    "rainfall_level": "Moderate Rain"
+  },
+  {
+    "station_id": "Station_K",
+    "region": "South Zone",
+    "time": "2026-03-24 00:00",
+    "hourly_rainfall_mm": 2.8,
+    "rainfall_level": "Light Rain"
+  },
+  {
+    "station_id": "Station_K",
+    "region": "South Zone",
+    "time": "2026-03-24 01:00",
+    "hourly_rainfall_mm": 9.5,
+    "rainfall_level": "Moderate Rain"
+  },
+  {
+    "station_id": "Station_K",
+    "region": "South Zone",
+    "time": "2026-03-24 02:00",
+    "hourly_rainfall_mm": 32.9,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_K",
+    "region": "South Zone",
+    "time": "2026-03-24 03:00",
+    "hourly_rainfall_mm": 16.2,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_K",
+    "region": "South Zone",
+    "time": "2026-03-24 04:00",
+    "hourly_rainfall_mm": 40.2,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_K",
+    "region": "South Zone",
+    "time": "2026-03-24 05:00",
+    "hourly_rainfall_mm": 35.8,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_K",
+    "region": "South Zone",
+    "time": "2026-03-24 06:00",
+    "hourly_rainfall_mm": 21.9,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_K",
+    "region": "South Zone",
+    "time": "2026-03-24 07:00",
+    "hourly_rainfall_mm": 10.3,
+    "rainfall_level": "Moderate Rain"
+  },
+  {
+    "station_id": "Station_L",
+    "region": "East Zone",
+    "time": "2026-03-24 00:00",
+    "hourly_rainfall_mm": 2.2,
+    "rainfall_level": "Light Rain"
+  },
+  {
+    "station_id": "Station_L",
+    "region": "East Zone",
+    "time": "2026-03-24 01:00",
+    "hourly_rainfall_mm": 9.8,
+    "rainfall_level": "Moderate Rain"
+  },
+  {
+    "station_id": "Station_L",
+    "region": "East Zone",
+    "time": "2026-03-24 02:00",
+    "hourly_rainfall_mm": 29.6,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_L",
+    "region": "East Zone",
+    "time": "2026-03-24 03:00",
+    "hourly_rainfall_mm": 12.5,
+    "rainfall_level": "Moderate Rain"
+  },
+  {
+    "station_id": "Station_L",
+    "region": "East Zone",
+    "time": "2026-03-24 04:00",
+    "hourly_rainfall_mm": 35.9,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_L",
+    "region": "East Zone",
+    "time": "2026-03-24 05:00",
+    "hourly_rainfall_mm": 30.9,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_L",
+    "region": "East Zone",
+    "time": "2026-03-24 06:00",
+    "hourly_rainfall_mm": 19.2,
+    "rainfall_level": "Heavy Rain"
+  },
+  {
+    "station_id": "Station_L",
+    "region": "East Zone",
+    "time": "2026-03-24 07:00",
+    "hourly_rainfall_mm": 8.6,
+    "rainfall_level": "Moderate Rain"
+  }
+]

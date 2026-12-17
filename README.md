@@ -12,7 +12,7 @@ flowchart LR
 
 ## Quick start
 
-**Inspect without installing anything.** Open the [S1 output](S1/results/desensitized_output.csv), [S3 training log](S3/results/logs.txt), [S4 planning artifacts](S4/results_P2C/artifacts/) or [S5 annotated source](S5/case1/results/src/). The [keyword visualization](keywords.html) and [survey and data terms](#data-and-model-terms) accompany the manuscript.
+**Inspect without installing anything.** Open the [S1 hourly rainfall output](S1/results/desensitized_output.csv) and its [comparison with the local run](S1/localLLM/comparison.csv), [S3 training log](S3/results/logs.txt), [S4 planning artifacts](S4/results_P2C/artifacts/) or [S5 annotated source](S5/case1/results/src/). The [keyword visualization](keywords.html) and [survey and data terms](#data-and-model-terms) accompany the manuscript.
 
 **Run locally.** Start in the repository root. Examples use a POSIX shell. Use a working copy because some scripts overwrite saved results. Review [resource permissions](#data-and-model-terms) before processing any inputs.
 
@@ -41,11 +41,11 @@ python S3/results/main.py --device cpu --epochs 1 --n-domain 64 --n-boundary 16 
 
 ## Scenarios and model identifiers
 
-These are the identifiers passed to the API by the current scripts. They do not establish the provider's historical model snapshot. The commands for S1–S5 require the API setup below. S6 trains locally.
+The table lists the model identifiers used by the current scripts. Historical model snapshots may differ. The DeepSeek scripts for S1–S5 require the API setup below. S1 also supports local execution with Ollama. S6 trains locally.
 
 | Scenario and entry point                                           | Input                                                              | Model and operation                                                                                    | Saved output                                                                                                     |
 | ------------------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------- |
-| [S1](S1/) · `python S1/S1.py`                                    | Simulated rainfall records from `S1/data/`                       | `deepseek-v4-pro` aggregates and masks fields                                                        | Hourly CSV and JSON in `S1/results/`                                                                           |
+| [S1](S1/) · Data desensitization<br>API · `python S1/S1.py`<br>Local · `python S1/localLLM/run.py` | Simulated five-minute rainfall records from `S1/data/` | `deepseek-v4-pro` processes the full CSV. Alternatively, `qwen3.5:35b-a3b-q4_K_M` infers regions from station names and Python handles anonymization, hourly aggregation, noise and classification. | Hourly CSV and JSON in [S1/results/](S1/results/) or [S1/localLLM/](S1/localLLM/) |
 | [S2](S2/) · `python S2/S2.py`                                    | Two depth series and one flow series extracted from Astlingen SWMM | `deepseek-v4-flash` infers rules and generates 288 five-minute records                               | Synthetic CSV and JSON in `S2/results/`                                                                        |
 | [S3](S3/) · `python S3/S3.py`                                    | MATLAB shallow-water example and task description                  | `deepseek-v4-flash` plans the modules. `deepseek-v4-pro` generates and repairs the code.           | PyTorch modules and entry point in `S3/results/`                                                               |
 | [S4](S4/) · `python S4/S4_P2C.py`                                | `Paper.md` and `Ji.inp`                                        | `deepseek-v4-pro` plans, analyzes, generates and reviews the project                                 | Plans, patches and Python project in `S4/results_P2C/`                                                         |
@@ -54,7 +54,9 @@ These are the identifiers passed to the API by the current scripts. They do not 
 
 ## API setup for regeneration
 
-The generators use the OpenAI Python SDK with `https://api.deepseek.com`. They need network access, an account with access to the configured models and sufficient usage credit. Requests can incur charges and transmit data, source code or article text. Only submit authorized inputs. Model availability and generated outputs can change.
+### DeepSeek API (S1–S5)
+
+The DeepSeek generators use the OpenAI Python SDK with `https://api.deepseek.com`. They need network access, an account with access to the configured models and sufficient usage credit. Requests can incur charges and transmit data, source code or article text. Only submit authorized inputs. Model availability and generated outputs can change.
 
 [.env.example](.env.example) documents a suggested variable name. **The scripts use literal key placeholders and do not load environment files.** Setting the variable alone has no effect. In a private working copy of the selected generator, add `import os` if missing and replace only the placeholder argument in `OpenAI(...)` with `api_key=os.environ["DEEPSEEK_API_KEY"],`. Then set the key for this shell session without putting it in command history.
 
@@ -68,11 +70,28 @@ Run the selected generator from the table, then clear the key with `unset DEEPSE
 
 Keep secrets outside the repository. Inspect generated code before running it. S3 automatically executes generated Python during validation, so run that generator in an isolated environment with limited access to files and credentials.
 
+### Ollama local API (S1)
+
+Install [Ollama](https://ollama.com/download) and start the app or service. If it is not already running, use `ollama serve` in a separate terminal. The local S1 route requires no DeepSeek account or API key.
+
+From the repository root, check the installed models and download the [Qwen3.5 model](https://ollama.com/library/qwen3.5) only if the exact tag is missing.
+
+```sh
+ollama list
+ollama pull qwen3.5:35b-a3b-q4_K_M  # Skip if already installed
+ollama show qwen3.5:35b-a3b-q4_K_M
+```
+
+Run `python S1/localLLM/run.py` to regenerate the local outputs, then `python S1/localLLM/compare.py` to compare them with the saved example. Once the weights are available locally, both steps can run offline.
+
 ## Execution notes
 
 A clean pip installation on macOS ARM64 passed `pip check`, S2 SWMM extraction (8,927 rows) and the one-epoch S3 CPU example. These checks did not include API calls or full model training.
 
 - **Environment.** [environment.yml](environment.yml) selects Python 3.12.13 and installs the direct dependencies from requirements.txt. The pins describe a reference environment. Transitive packages and platform builds can vary. The SDK and PyTorch pins were selected for this environment and do not identify the original experiments' package versions.
+- **S1.** Both routes convert 1,152 readings from 12 stations into 96 hourly records. The [Ollama route](#ollama-local-api-s1) updates the local [CSV](S1/localLLM/desensitized_output.csv), [JSON](S1/localLLM/desensitized_output.json) and [run metadata](S1/localLLM/run_metadata.json). The comparison script checks both outputs against the raw readings.
+  - The [comparison](S1/localLLM/comparison.csv) for 17 December 2026 found all 96 station–hour pairs in each file, with no duplicates. Hourly rainfall fell within the allowed ±0.3 mm of the sum of 12 readings for **96/96 local records and 11/96 records in the saved example**. DeepSeek was not rerun, and the input version and model snapshot behind the saved example are unknown.
+  - Each file classified all 96 amounts consistently with its own reported rainfall. The files agreed on 78 rainfall classes and 11 of 12 station regions. No independent region labels were available. See the [S1 run notes](S1/localLLM/README.md) for the noise settings, station matching and individual differences.
 - **S2 and S4.** PySWMM and swmm-toolkit provide the simulation interface and engine. To regenerate the S2 source series, run `python S2/data/generate_swmm_csv.py` before S2. This local step overwrites files under `S2/data/`. S4 generation ends with a patch review. Inspect the generated configuration and resolve the path to `S4/results_P2C/Ji.inp` before attempting training. Generation alone does not validate the surrogate.
 - **S3 and S6.** CPU execution is supported. CUDA requires a compatible PyTorch build and driver. S3 defaults to a machine-specific validation interpreter unless TORCH_PYTHON is set. Its defaults are three repair attempts and a 300-second validation timeout. S6 reads from its working directory. Load only trusted checkpoint and pickle files.
 - **S5.** The requirements file inside the generated results describes the simulation example. Use the root requirements file for the generator.
@@ -108,4 +127,7 @@ Preserve applicable notices when copying or modifying third-party resources.
 
 ### Tools and services
 
-The [Python dependencies](requirements.txt) are installed separately. Each package retains its own license. Consult the installed distribution's license files for the selected version, including any bundled native libraries. The OpenAI Python SDK is the client library. S1–S5 send requests to the [DeepSeek API](https://platform.deepseek.com/). Use of the service and its outputs is subject to the applicable provider agreement. This repository supplies no API credentials or model service access.
+The [Python dependencies](requirements.txt) are installed separately. Each package retains its own license. Consult the installed distribution's license files for the selected version, including any bundled native libraries.
+
+- **DeepSeek.** The S1–S5 cloud scripts use the OpenAI Python SDK to call the [DeepSeek API](https://platform.deepseek.com/). Use of the service and its outputs is subject to the applicable provider agreement. This repository supplies no API credentials or model service access.
+- **Ollama.** The [local S1 script](S1/localLLM/run.py) uses Python’s standard library to call the [Ollama chat API](https://docs.ollama.com/api/chat) at `http://127.0.0.1:11434/api/chat`. Only the 12 station names and region instructions go to Qwen. Python processes the rainfall readings locally. Install Ollama and the model weights separately and review their respective licenses before reuse or redistribution.
