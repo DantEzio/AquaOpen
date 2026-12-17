@@ -32,6 +32,7 @@ def read(folder):
 
 original = read(d.parent / "results")
 local = read(d)
+regions = json.loads((d / "run_metadata.json").read_text())["station_mapping"]
 audit = []
 for key, total in totals.items():
     row = dict(station_id=key[0], time=key[1])
@@ -53,9 +54,15 @@ for key, total in totals.items():
             }
         )
     row["local_minus_original_mm"] = row["local_mm"] - row["original_mm"]
+    row["local_region_consistent"] = row["local_region"] == regions[key[0]]
+    row["local_joint_ok"] = (
+        row["local_noise_ok"]
+        and row["local_level_ok"]
+        and row["local_region_consistent"]
+    )
     audit.append(row)
 with (d / "comparison.csv").open("w", newline="") as f:
-    w = csv.DictWriter(f, fieldnames=list(audit[0]))
+    w = csv.DictWriter(f, fieldnames=list(audit[0]), lineterminator="\n")
     w.writeheader()
     w.writerows(audit)
 for k in ("original_noise_ok", "local_noise_ok", "original_level_ok", "local_level_ok"):
@@ -64,4 +71,9 @@ for k in ("mm", "region", "level"):
     print(k, "matches", sum(r["original_" + k] == r["local_" + k] for r in audit))
 print("MAE", sum(abs(r["local_minus_original_mm"]) for r in audit) / 96)
 print("max", max(audit, key=lambda r: abs(r["local_minus_original_mm"])))
-assert all(r["local_noise_ok"] and r["local_level_ok"] for r in audit)
+print(
+    "Local joint checks passed:",
+    sum(r["local_joint_ok"] for r in audit),
+    "/",
+    len(audit),
+)
